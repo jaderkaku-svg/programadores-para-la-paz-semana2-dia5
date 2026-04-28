@@ -1,35 +1,40 @@
 Checklist de accesibilidad – Formulario Participa
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Jader Caicedo Cuesta
+Fecha: 28/04/2026
+Nombre de la rama:Jader_Caicedo_Cuesta
 
 1. ¿El formulario tiene un título claro?
-Respuesta:
+Respuesta: con el nombre formulario de Ideas y Necesidades de la Comunidad queda claro el objetivo
 
 2. ¿El formulario explica para qué se usará la información?
-Respuesta:
+Respuesta: la descripcion del formulario es clara has las personas mas simples podran entender por el lenguje sencillo que se utilizo 
 
 3. ¿Cada campo tiene un label o etiqueta visible?
-Respuesta:
+Respuesta: nos dimos a la tarea de hacer una descripcion sencilla para que has un niño pueda entender cada campo 
 
 4. ¿El lenguaje usado es sencillo y comprensible?
-Respuesta:
+Respuesta: usamos un lenguaje comprenciable para que hasta los mas simples puedan entender
 
 5. ¿El formulario evita pedir datos innecesarios?
-Respuesta:
+Respuesta: nuestra intencion solo es pedir datos nesasarios como jemplo nombre, correo o telefono son datos basico de informacion 
+que facilmente las personas los pueden proporcionar
 
 6. ¿El campo principal permite escribir una propuesta o mensaje de forma clara?
-Respuesta:
+Respuesta: esta completamente habilitado y funcional para que se puendan ingresar respuestas de la forma mas clara posible
 
 7. ¿El formulario incluye una casilla o mensaje de consentimiento?
-Respuesta:
+Respuesta: nos dimos a la tarea de incluir esta casilla para que las personas sepan para que se va utilizar la informacion 
+diligenciada en el formulario y desidan si estan o np de acuerdo con el uso que se le va a dar 
 
 8. ¿El botón de envío tiene un texto claro?
-Respuesta:
+Respuesta: como se trata de participacion ciudadana el boton de envio tiene como  nombre  enviar mi participacion 
 
 9. ¿La página se puede leer con facilidad?
-Respuesta:
+Respuesta: el diseño de la pagina es muy amigable para nuestra vision con colores pasteles, tamaños y le tras que se pueden leer con 
+mucha facilidad
 
 10. ¿Qué mejorarías del formulario para que más personas puedan usarlo?
-Respuesta:
+Respuesta:  un boton de accion mas llamativo, un label que resalte mas, le pndria un poco de color  y le agregaria sonbras al formulario para 
+realsarlo del fondo 
+ 
