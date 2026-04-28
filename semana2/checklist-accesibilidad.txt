@@ -18,7 +18,7 @@ Respuesta: usamos un lenguaje comprenciable para que hasta los mas simples pueda
 
 5. ¿El formulario evita pedir datos innecesarios?
 Respuesta: nuestra intencion solo es pedir datos nesasarios como jemplo nombre, correo o telefono son datos basico de informacion 
-que facilmente las personas los pueden proporcionar
+que facilmente las personas los puedan ingresar
 
 6. ¿El campo principal permite escribir una propuesta o mensaje de forma clara?
 Respuesta: esta completamente habilitado y funcional para que se puendan ingresar respuestas de la forma mas clara posible
